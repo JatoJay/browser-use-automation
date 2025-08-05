@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Browser Use Automation
 
 A Python automation project using browser-use to compare AI model pricing and perform web-based research tasks.
@@ -80,3 +81,6 @@ The agent will:
 ## License
 
 MIT License - see LICENSE file for details
+=======
+# browser-use-automation
+>>>>>>> origin/main
